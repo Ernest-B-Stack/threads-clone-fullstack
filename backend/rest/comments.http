@@ -1,0 +1,18 @@
+GET http://localhost:3000/comments HTTP/1.1
+
+###
+
+GET http://localhost:3000/comments?parentId=69f7ce7b09c359c4757ceff9 HTTP/1.1
+
+###
+
+
+POST http://localhost:3000/comments HTTP/1.1
+content-type: application/json
+
+{
+    
+    "text": "i am a nested comment inside the third comment",
+    "userId": "69f55bd772be9c01477ec19d",
+    "parentId":"69f7cd0b09c359c4757ceff8"
+}
