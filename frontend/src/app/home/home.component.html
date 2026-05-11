@@ -1,0 +1,14 @@
+<div class="container">
+  <!-- This is now recognized because of the imports above -->
+  <app-comment-form (formSubmitted)="createComment($event)"></app-comment-form>
+
+  <hr />
+
+  <div class="comments-list">
+    <!-- CommonModule makes *ngFor work -->
+    <app-comment 
+      *ngFor="let comment of comments()" 
+      [comment]="comment">
+    </app-comment>
+  </div>
+</div>
